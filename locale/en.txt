@@ -1,0 +1,33 @@
+#: locale=en
+
+## Media
+
+### Title
+panorama_B0C1F3F1_80F1_9560_41D6_76556DBA8D40.label = Entrada
+panorama_B0C02A98_80F0_B7A0_41CD_394ADE2ACF7A.label = Vestíbulo
+panorama_B2FAFFAB_80F1_8DE0_4197_E839B98A4694.label = centro investigación 
+panorama_B0C05ABE_80F1_B7E0_41B9_6835F56702D0.label = colección puertorriqueña
+panorama_B0C10D01_80F1_92A0_41DD_A498A40B9313.label = entrada1
+panorama_B0C04634_80F0_7EE0_41B6_F4F139D10F1B.label = libros raros
+panorama_B0C06F44_80F0_8EA0_41CD_FC6FC71316F8.label = mesas y anaqueles
+panorama_B0C01865_80F0_9360_41B5_A9557F930FF0.label = pasillos salas investigacón
+panorama_B0C04165_80F0_B560_41DA_8B69B809DD77.label = referencia
+
+## Skin
+
+### Image
+Image_0435F73B_2D0F_4BF4_4181_65F86A8DAC19.url = skin/Image_0435F73B_2D0F_4BF4_4181_65F86A8DAC19_en.jpg
+
+### Label
+Label_22BB22F4_3075_D173_41BB_3ACDC6CCCC83.text = Biblioteca Dr. Karl W. Westmeier 
+Label_22BB32F4_3075_D173_4191_C8B45B85DEB8.text = San Juan
+
+### Multiline Text
+HTMLText_29DD1615_3597_79DF_41C4_7593739E5260.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>Company Name</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>info@loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Seminario Teológico de Puerto Rico_San Juan
